@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource/open-sans": "^5.2.7",
+    "@fontsource/open-sans": "^5.3.1",
     "@fontsource/work-sans": "^5.3.1",
     "lucide-react": "^1.89.0",
     "react": "^19.3.1",
